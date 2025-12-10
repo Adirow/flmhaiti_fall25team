@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flmhaiti_fall25team/theme.dart';
-import 'package:flmhaiti_fall25team/screens/auth/login_screen.dart';
+import 'package:flmhaiti_fall25team/screens/auth/auth_wrapper.dart';
 import 'package:flmhaiti_fall25team/supabase/supabase_config.dart';
 import 'package:flmhaiti_fall25team/encounter/config/encounter_config.dart';
 import 'package:flmhaiti_fall25team/l10n/arb/l10n.dart';
@@ -54,7 +54,7 @@ class DentalRootsApp extends StatelessWidget {
               GlobalWidgetsLocalizations.delegate,
               GlobalCupertinoLocalizations.delegate,
             ],
-            home: const LoginScreen(),
+            home: const AuthWrapper(),
           ),
         );
       },
