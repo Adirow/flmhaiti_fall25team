@@ -8,6 +8,8 @@ import 'package:flmhaiti_fall25team/screens/billing/billing_screen.dart';
 import 'package:flmhaiti_fall25team/screens/encounters/encounter_screen.dart';
 import 'package:flmhaiti_fall25team/screens/forms/template_list_page.dart';
 import 'package:flmhaiti_fall25team/screens/patients/patient_list_screen.dart';
+import 'package:flmhaiti_fall25team/screens/pharmacy/pharmacy_screen.dart';
+import 'package:flmhaiti_fall25team/screens/pharmacy/prescriptions_list_screen.dart';
 import 'package:flmhaiti_fall25team/localization/language_selector.dart';
 import 'package:supabase_flutter/supabase_flutter.dart' show User;
 
@@ -115,6 +117,26 @@ class DashboardScreen extends StatelessWidget {
                   onTap: () => Navigator.push(
                     context,
                     MaterialPageRoute(builder: (_) => const BillingScreen()),
+                  ),
+                ),
+                _DashboardCard(
+                  title: 'Prescriptions',
+                  subtitle: 'Create & manage prescriptions',
+                  icon: Icons.assignment,
+                  color: const Color(0xFF2196F3),
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const PrescriptionsListScreen()),
+                  ),
+                ),
+                _DashboardCard(
+                  title: 'Pharmacy',
+                  subtitle: 'Inventory & stock',
+                  icon: Icons.local_pharmacy_outlined,
+                  color: const Color(0xFF7B1FA2),
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const PharmacyScreen()),
                   ),
                 ),
                 _DashboardCard(
